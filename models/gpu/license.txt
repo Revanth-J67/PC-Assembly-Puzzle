@@ -1,0 +1,11 @@
+Model Information:
+* title:	NVIDIA RTX 5090 Founders Edition - Free download
+* source:	https://sketchfab.com/3d-models/nvidia-rtx-5090-founders-edition-free-download-29f1a4fc0b714bcc837d7f78ddd28e9b
+* author:	mistrender (https://sketchfab.com/mistrender)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "NVIDIA RTX 5090 Founders Edition - Free download" (https://sketchfab.com/3d-models/nvidia-rtx-5090-founders-edition-free-download-29f1a4fc0b714bcc837d7f78ddd28e9b) by mistrender (https://sketchfab.com/mistrender) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)

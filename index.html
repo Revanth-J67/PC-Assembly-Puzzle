@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Interactive 3D PC Assembly Puzzle Game - Learn to build a PC by assembling components in the correct order">
+    <title>PC Assembly Puzzle | Build Your PC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <h2 class="loader-title">PC ASSEMBLY PUZZLE</h2>
+            <p class="loader-subtitle">Loading 3D Components...</p>
+            <div class="loader-progress-bar">
+                <div class="loader-progress-fill" id="load-progress"></div>
+            </div>
+            <p class="loader-percent" id="load-percent">0%</p>
+        </div>
+    </div>
+
+    <div id="toast" class="toast hidden">
+        <span class="toast-icon">⚠️</span>
+        <span class="toast-message" id="toast-message"></span>
+    </div>
+
+    <div id="app" class="app hidden">
+        <header id="instruction-bar">
+            <div class="instruction-content">
+                <div class="step-badge" id="step-badge">STEP 1</div>
+                <p class="instruction-text" id="instruction-text">Loading components...</p>
+            </div>
+            <div class="progress-tracker" id="progress-tracker">
+                <div class="progress-step completed" data-step="0">
+                    <div class="step-dot"></div><span>MB</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="1">
+                    <div class="step-dot"></div><span>CPU</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-dot"></div><span>RAM</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-dot"></div><span>SSD</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="4">
+                    <div class="step-dot"></div><span>Case</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="5">
+                    <div class="step-dot"></div><span>GPU</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="6">
+                    <div class="step-dot"></div><span>PSU</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <aside id="sidebar">
+                <h2 class="sidebar-title"><span class="sidebar-icon">🧩</span>COMPONENTS</h2>
+                <div class="component-list" id="component-list"></div>
+                <div class="sidebar-footer">
+                    <div class="assembly-progress">
+                        <span>Assembly Progress</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar-fill" id="assembly-progress-fill"></div>
+                        </div>
+                        <span class="progress-text" id="progress-text">0 / 7</span>
+                    </div>
+                </div>
+            </aside>
+
+            <main id="main-panel">
+                <canvas id="three-canvas"></canvas>
+                <!-- Drag Phase Overlay -->
+                <div id="drag-overlay" class="drag-overlay hidden">
+                    <div class="drag-phase-badge">
+                        <span class="drag-phase-icon" id="drag-phase-icon">↔</span>
+                        <span class="drag-phase-text" id="drag-phase-text">Drag to align</span>
+                    </div>
+                </div>
+                <button id="place-btn" class="place-btn hidden">
+                    <span class="place-btn-icon">📌</span>
+                    PLACE COMPONENT
+                </button>
+            </main>
+        </div>
+    </div>
+
+    <div id="completion-overlay" class="completion-overlay hidden">
+        <div class="completion-content">
+            <h1 class="completion-title">🎉 CONGRATULATIONS! 🎉</h1>
+            <p class="completion-subtitle">You've successfully assembled the PC!</p>
+            <div class="completion-stats">
+                <div class="stat-item"><span class="stat-label">Components Placed</span><span class="stat-value">7 /
+                        7</span></div>
+                <div class="stat-item"><span class="stat-label">Time Taken</span><span class="stat-value"
+                        id="time-taken">--:--</span></div>
+            </div>
+            <button class="restart-btn" id="restart-btn">🔄 BUILD AGAIN</button>
+        </div>
+        <canvas id="confetti-canvas"></canvas>
+    </div>
+
+    <script type="importmap">
+    { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+    </script>
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>

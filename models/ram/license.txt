@@ -1,0 +1,11 @@
+Model Information:
+* title:	RAM Gigabyte DDR4 16GB (2x8GB) 3600Mhz AORUS RGB
+* source:	https://sketchfab.com/3d-models/ram-gigabyte-ddr4-16gb-2x8gb-3600mhz-aorus-rgb-ac4d42f988ef4226a7a276e447a19bd3
+* author:	Sterflycreator (https://sketchfab.com/poll1980v)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "RAM Gigabyte DDR4 16GB (2x8GB) 3600Mhz AORUS RGB" (https://sketchfab.com/3d-models/ram-gigabyte-ddr4-16gb-2x8gb-3600mhz-aorus-rgb-ac4d42f988ef4226a7a276e447a19bd3) by Sterflycreator (https://sketchfab.com/poll1980v) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

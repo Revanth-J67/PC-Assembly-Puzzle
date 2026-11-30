@@ -1,0 +1,11 @@
+Model Information:
+* title:	AMD Ryzen 7600X (AM5 Socket)
+* source:	https://sketchfab.com/3d-models/amd-ryzen-7600x-am5-socket-43471f4be23a4e8198e6391e5da0ccfe
+* author:	Alex (https://sketchfab.com/alex.ars.460)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "AMD Ryzen 7600X (AM5 Socket)" (https://sketchfab.com/3d-models/amd-ryzen-7600x-am5-socket-43471f4be23a4e8198e6391e5da0ccfe) by Alex (https://sketchfab.com/alex.ars.460) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
